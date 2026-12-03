@@ -1,0 +1,19 @@
+{
+  "name": "数独练习室",
+  "short_name": "数独练习",
+  "description": "练习多种数独玩法。这是练习工具，不承诺提高智力。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#f3efe6",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
